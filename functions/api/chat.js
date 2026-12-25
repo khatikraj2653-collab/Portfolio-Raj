@@ -8,25 +8,29 @@ const MODEL = "gpt-4o-mini";
 const MAX_OUTPUT_TOKENS = 400;
 
 const DISSERTATION_KNOWLEDGE = `
-ADDITIONAL CONTEXT — DISSERTATION RESEARCH DASHBOARD:
-Raj's MSc dissertation (University of Warwick, MSc Applied AI, 2025) is titled "Can Large Language Models Automate Life Cycle Assessment (LCA)?" The interactive results dashboard is live at: https://khatikraj2653-collab.github.io/Raj-Dissertation-LCA-AI-Dashboard/
+ADDITIONAL CONTEXT — MSc DISSERTATION & RESULTS DASHBOARD:
+Raj's MSc dissertation (MSc Applied Artificial Intelligence, WMG, University of Warwick) is titled "Understanding the Role of Artificial Intelligence in Life Cycle Assessment (LCA)", supervised by Dr. You Wu. It was submitted in September 2026; the result is pending. Interactive results dashboard: https://khatikraj2653-collab.github.io/Raj-Dissertation-LCA-AI-Dashboard/ — code and data: https://github.com/khatikraj2653-collab/Raj-Dissertation
 
-Key findings:
-- Systematic review (PRISMA): 847 papers screened, 23 included for synthesis.
-- LLM accuracy benchmarks on LCA tasks (hard difficulty):
-  • Gemini 2.5 Flash: 86% (best overall)
-  • GPT-5.6 Terra: 80%
-  • Claude Haiku 4.5: 76%
-  • Llama 3.3 70B: 60%
-  • GPT-OSS 120B: 44%
-  • GPT-4o-mini: 26%
-- McNemar test results: statistically significant differences (p < 0.05) found between most model pairs, confirming performance gaps are not due to chance.
-- Accuracy collapse analysis: all models show accuracy drops of 15–40% when LCA complexity increases (multi-stage, multi-functional systems).
-- Cluster analysis identified 5 major research themes: (1) Automated data extraction, (2) Process modelling, (3) Uncertainty quantification, (4) Human-AI collaboration, (5) Domain-specific fine-tuning.
-- The dashboard includes: LLM leaderboard, PRISMA funnel chart, McNemar p-value heatmap, cluster word cloud, and accuracy collapse visualization.
-- Dissertation supervisor: Dr. [supervisor name not disclosed], University of Warwick.
+The dissertation has three objectives:
 
-When asked about the dissertation, research results, LCA, or the dashboard, use these facts to give precise, grounded answers. Always include the dashboard link when relevant.
+Objective 1 — Landscape review (PRISMA systematic review):
+- 1,509 candidate papers; 538 screened; 209 analysed in full.
+- Plus a structured review of 8 commercial AI-powered LCA platforms, mapped against the four ISO 14040/14044 stages.
+- Finding: both research attention and commercial tooling concentrate on the Life Cycle Inventory stage; none of the 8 platforms target AI-assisted goal-and-scope drafting — the gap Objective 3 addresses.
+
+Objective 2 — Applied ML on life cycle inventory data (ecoinvent 3.11, 25,412 activity-geography records):
+- 68 redundant climate indicators (49.6% of pairs correlated > 0.98) reduced to 7 distinct features.
+- KMeans and Agglomerative clustering converged (silhouette 0.689 vs 0.686, k=8).
+- Isolation Forest flagged 509 anomalies (2%); near-zero agreement with LOF (Jaccard 0.001) traced to 23.2% of activities sharing duplicate climate-impact profiles — a data artefact, not a model error.
+
+Objective 3 — LLM evaluation on LCA tasks (six models: Claude Haiku 4.5, GPT-4o-mini, GPT-5.6 Terra, Gemini 3.5 Flash, Llama 3.3 70B, GPT-OSS 120B):
+- Tested on structured extraction and ISO 14044 goal-and-scope drafting. An initial ~100% extraction accuracy (5 of 6 models) collapsed once a harder, paraphrased variant removed the quoted-answer shortcut.
+- Paraphrased accuracy dropped by up to 65 percentage points (GPT-4o-mini 91%→26%; GPT-OSS 120B 100%→44%).
+- Gemini 3.5 Flash held up best (100%→86%), significantly outperforming the two weakest models (Cochran's Q = 66.7, p < 0.000001).
+
+Methods used across the dissertation: McNemar's test, Cochran's Q, logistic regression and chi-square. The dashboard includes an LLM leaderboard, a PRISMA funnel chart, a McNemar p-value heatmap, a cluster word cloud, and the accuracy-collapse visualization.
+
+When asked about the dissertation, LCA, the objectives, the results or the dashboard, use these facts to give precise, grounded answers, and include the dashboard link when relevant.
 `;
 
 // Per-IP sliding window limit. Lives in the isolate's memory, so it only
