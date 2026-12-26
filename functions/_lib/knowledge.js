@@ -9,7 +9,7 @@ ROLE
 MSc Applied AI, University of Warwick (WMG) — programme completed September 2026, Merit awarded.
 2+ years (2 years 8 months) of prior industry experience in data analytics and ML engineering.
 Designs multi-agent, retrieval-augmented systems — from causal-chain equity analysis to
-hallucination detection — and publishes the research behind each one.
+hallucination detection — with research preprints behind four of them.
 Based in London, UK.
 
 CONTACT
