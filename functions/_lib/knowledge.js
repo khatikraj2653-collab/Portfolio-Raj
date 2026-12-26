@@ -184,7 +184,7 @@ domain each time.
    Source: https://github.com/khatikraj2653-collab/RetailResearchAssistant
 
 PAPERS
-All four preprints are live on SSRN and in active submission to peer-reviewed journals.
+All four preprints are live on SSRN.
 
 1. "A Domain-Specific Causal Chain RAG System for Semiconductor Equity Analysis"
    SSRN 7199998. An 18-factor causal-chain RAG system for semiconductor equities. Across
