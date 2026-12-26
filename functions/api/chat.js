@@ -9,7 +9,7 @@ const MAX_OUTPUT_TOKENS = 400;
 
 const DISSERTATION_KNOWLEDGE = `
 ADDITIONAL CONTEXT — MSc DISSERTATION & RESULTS DASHBOARD:
-Raj's MSc dissertation (MSc Applied Artificial Intelligence, WMG, University of Warwick) is titled "Understanding the Role of Artificial Intelligence in Life Cycle Assessment (LCA)", supervised by Dr. You Wu. It was submitted in September 2026; the result is pending. Interactive results dashboard: https://khatikraj2653-collab.github.io/Raj-Dissertation-LCA-AI-Dashboard/ — code and data: https://github.com/khatikraj2653-collab/Raj-Dissertation
+Raj's MSc dissertation (MSc Applied Artificial Intelligence, WMG, University of Warwick) is titled "Understanding the Role of Artificial Intelligence in Life Cycle Assessment (LCA)", supervised by Dr. You Wu. It was submitted in September 2026. Raj has been awarded the MSc with Merit. Interactive results dashboard: https://khatikraj2653-collab.github.io/Raj-Dissertation-LCA-AI-Dashboard/ — code and data: https://github.com/khatikraj2653-collab/Raj-Dissertation
 
 The dissertation has three objectives:
 
