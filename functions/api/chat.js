@@ -4,7 +4,7 @@ import { hashIp, putLog } from "../_lib/log.js";
 
 const MAX_MESSAGE_LEN = 800;
 const MAX_HISTORY_TURNS = 6; // 6 messages = 3 user/assistant pairs
-const MODEL = "gpt-4o-mini";
+const MODEL = "gpt-6-luna";
 const MAX_OUTPUT_TOKENS = 400;
 
 const DISSERTATION_KNOWLEDGE = `
@@ -131,7 +131,11 @@ export async function onRequestPost({ request, env }) {
       body: JSON.stringify({
         model: MODEL,
         temperature: 0,
-        max_tokens: MAX_OUTPUT_TOKENS,
+        // gpt-6-luna is a reasoning model: disable reasoning so the whole
+        // token budget goes to the visible reply (otherwise it can return
+        // empty), and use the current max_completion_tokens field.
+        reasoning_effort: "none",
+        max_completion_tokens: MAX_OUTPUT_TOKENS,
         messages,
       }),
     });
