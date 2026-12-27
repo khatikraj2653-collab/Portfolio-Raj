@@ -18,13 +18,13 @@ function isBot(ua) {
   return BOT_PATTERN.test(ua);
 }
 
-// The site has one CV name, Raj_Khatik_CV_2026: a new CV replaces the contents
-// of that file. It was briefly published as ..._2027_AI and some browsers still
-// remember that redirect, so the 2027 address sends them back. The query string
-// stops them looping on the remembered redirect.
+// The site has one CV file, Raj_Khatik_CV_2026.pdf: a new CV replaces its
+// contents. Older CV addresses forward to it. The query string stops a loop in
+// browsers that remember an earlier 2026 -> 2027_AI redirect.
 const RETIRED = {
   "/Raj_Khatik_CV_2027_AI.pdf": "/Raj_Khatik_CV_2026.pdf?from=2027",
-  "/Raj_Khatik_CV_2027_AI.docx": "/Raj_Khatik_CV_2026.docx?from=2027",
+  "/Raj_Khatik_CV_2027_AI.docx": "/Raj_Khatik_CV_2026.pdf?from=2027",
+  "/Raj_Khatik_CV_2026.docx": "/Raj_Khatik_CV_2026.pdf?from=word",
 };
 
 export async function onRequest(context) {
