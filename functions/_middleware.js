@@ -18,16 +18,24 @@ function isBot(ua) {
   return BOT_PATTERN.test(ua);
 }
 
-// The CV files were renamed; keep links to the old names working.
-const MOVED = {
-  "/Raj_Khatik_CV_2026.pdf": "/Raj_Khatik_CV_2027_AI.pdf",
-  "/Raj_Khatik_CV_2026.docx": "/Raj_Khatik_CV_2027_AI.docx",
+// The site has one CV name, Raj_Khatik_CV_2026: a new CV replaces the contents
+// of that file. It was briefly published as ..._2027_AI and some browsers still
+// remember that redirect, so the 2027 address sends them back. The query string
+// stops them looping on the remembered redirect.
+const RETIRED = {
+  "/Raj_Khatik_CV_2027_AI.pdf": "/Raj_Khatik_CV_2026.pdf?from=2027",
+  "/Raj_Khatik_CV_2027_AI.docx": "/Raj_Khatik_CV_2026.docx?from=2027",
 };
 
 export async function onRequest(context) {
   const { request, env, next } = context;
   const { pathname, origin } = new URL(request.url);
-  if (MOVED[pathname]) return Response.redirect(origin + MOVED[pathname], 301);
+  if (RETIRED[pathname]) {
+    return new Response(null, {
+      status: 302,
+      headers: { Location: origin + RETIRED[pathname], "Cache-Control": "no-store" },
+    });
+  }
   const response = await next();
 
   try {
