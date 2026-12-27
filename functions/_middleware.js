@@ -18,8 +18,16 @@ function isBot(ua) {
   return BOT_PATTERN.test(ua);
 }
 
+// The CV files were renamed; keep links to the old names working.
+const MOVED = {
+  "/Raj_Khatik_CV_2026.pdf": "/Raj_Khatik_CV_2027_AI.pdf",
+  "/Raj_Khatik_CV_2026.docx": "/Raj_Khatik_CV_2027_AI.docx",
+};
+
 export async function onRequest(context) {
   const { request, env, next } = context;
+  const { pathname, origin } = new URL(request.url);
+  if (MOVED[pathname]) return Response.redirect(origin + MOVED[pathname], 301);
   const response = await next();
 
   try {
