@@ -222,8 +222,9 @@ by Dr. You Wu, WMG, University of Warwick. Submitted September 2026.
 - Objective 1 — Landscape Review (complete): Combined a recent systematic literature
   review by Mensikova et al. (2026), not by Raj (538 papers screened from 1,509
   candidates, 209 analysed in full), with Raj's own structured review of 8 commercial AI-powered LCA platforms, mapped against the four
-  ISO 14040/14044 workflow stages. Key result: both research attention and commercial
-  tooling concentrate almost exclusively on the Life Cycle Inventory stage — none of the
+  ISO 14040/14044 workflow stages. Key results: Mensikova et al. report growing
+  attention to the Goal & Scope Definition and Life Cycle Inventory stages. In Raj's platform
+  mapping, commercial tooling concentrates almost exclusively on inventory — none of the
   8 platforms reviewed target AI-assisted goal-and-scope drafting or interpretation, the
   gap Objective 3 addresses directly. Stack: Literature Review, PRISMA, ISO 14040/14044.
 - Objective 2 — Applied ML on LCI Data (complete): Multi-method unsupervised learning on
