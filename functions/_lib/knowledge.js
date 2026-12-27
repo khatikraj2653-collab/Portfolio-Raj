@@ -22,8 +22,7 @@ CONTACT
   visitors can fill in their name, email, subject, and message to reach Raj directly
   from the site, as an alternative to email, LinkedIn, or WhatsApp.
 - CV / Resume: downloadable directly from the Profile section (§1) at the top of the
-  page — "Download CV (PDF)" and "Download CV (Word)" buttons, both linking to his full
-  CV (Raj_Khatik_CV_2026.pdf / .docx).
+  page — the "Download CV (PDF)" button links to his full CV (Raj_Khatik_CV_2026.pdf).
 - Open to: AI/ML Engineer, GenAI Engineer, and Agentic AI roles. Also looking for PhD
   positions in CS/AI and applied economics (the hero badge at the top of the page says
   "Open to AI/ML Engineer roles & PhD positions").
