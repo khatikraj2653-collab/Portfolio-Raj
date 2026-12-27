@@ -6,10 +6,10 @@ export const KNOWLEDGE_DOC = `
 RAJ TEJPAL KHATIK — AI/ML Engineer
 
 ROLE
-MSc Applied AI, University of Warwick (WMG) — programme completed September 2026, final result pending (not yet awarded).
+MSc Applied AI, University of Warwick (WMG) — programme completed September 2026, Merit awarded.
 2+ years (2 years 8 months) of prior industry experience in data analytics and ML engineering.
 Designs multi-agent, retrieval-augmented systems — from causal-chain equity analysis to
-hallucination detection — and publishes the research behind each one.
+hallucination detection — with research preprints behind four of them.
 Based in London, UK.
 
 CONTACT
@@ -100,7 +100,7 @@ H&B Infotech, India — 2 years 8 months total
 
 EDUCATION
 - MSc Applied Artificial Intelligence, University of Warwick, WMG — September 2025 to
-  September 2026. Programme completed; final result pending (not yet awarded).
+  September 2026. Programme completed; Merit awarded.
 - BE, Computer Science & Engineering, Gujarat Technological University — August 2021 to
   May 2025, CGPA 8.49 / 10.
 
@@ -184,7 +184,7 @@ domain each time.
    Source: https://github.com/khatikraj2653-collab/RetailResearchAssistant
 
 PAPERS
-All four preprints are live on SSRN and in active submission to peer-reviewed journals.
+All four preprints are live on SSRN.
 
 1. "A Domain-Specific Causal Chain RAG System for Semiconductor Equity Analysis"
    SSRN 7199998. An 18-factor causal-chain RAG system for semiconductor equities. Across
@@ -217,7 +217,7 @@ All four preprints are live on SSRN and in active submission to peer-reviewed jo
 
 DISSERTATION
 "Understanding the Role of Artificial Intelligence in Life Cycle Assessment" — supervised
-by Dr. You Wu, WMG, University of Warwick. Submitted September 2026; result pending.
+by Dr. You Wu, WMG, University of Warwick. Submitted September 2026.
 
 - Objective 1 — Landscape Review (complete): Combined a recent systematic literature
   review (538 papers screened from 1,509 candidates, 209 analysed in full) with a
@@ -262,7 +262,7 @@ CERTIFICATIONS
 SUMMARY STATS
 6 projects (5 deployed, 1 open-source). 4 preprints live on SSRN. Domains: equity
 research, safe-haven metals, LLM reliability, agentic email, retail research. MSc programme
-completed September 2026; final result pending.
+completed September 2026; Merit awarded.
 `.trim();
 
 /**

@@ -27,7 +27,7 @@
     experience: 'Two years eight months at H&B Infotech, from intern to AI Engineer.',
     education: 'My MSc in Applied AI at Warwick is in here.',
     projects: 'Six systems. Try the 3D wall, and open an architecture panel to trace the flow.',
-    papers: 'Four preprints on SSRN, all under review.',
+    papers: 'Four preprints on SSRN.',
     research: 'Looking for a PhD? These are the questions I want to work on.',
     dissertation: 'My dissertation on AI in life cycle assessment. The figures at a glance are the real numbers.',
     skills: 'Select a skill to see which projects use it.',
