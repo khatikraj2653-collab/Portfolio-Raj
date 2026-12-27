@@ -62,8 +62,9 @@ CONTACT
   THEME 3 — AI for sustainability analysis (life cycle assessment, LCA). Question: where
   can AI genuinely help with LCA, and where does it fall short of what ISO 14040/14044
   requires? This is the MSc dissertation, supervised by Dr. You Wu (WMG). Findings:
-  systematic review of 538 papers screened from 1,509 (209 analysed in full) plus 8
-  commercial AI-powered LCA platforms — none target AI-assisted goal-and-scope drafting;
+  a published systematic review by Mensikova et al. (2026), not by Raj, screened 538
+  papers from 1,509 (209 analysed in full); Raj's own mapping of 8 commercial
+  AI-powered LCA platforms found none targets AI-assisted goal-and-scope drafting;
   on ecoinvent 3.11 (25,412 records) 68 redundant climate indicators reduced to 7
   features, KMeans and Agglomerative converged (silhouette 0.689 vs 0.686); Isolation
   Forest flagged 509 anomalies (2%), traced to 23.2% of activities sharing duplicate
@@ -219,8 +220,8 @@ DISSERTATION
 by Dr. You Wu, WMG, University of Warwick. Submitted September 2026.
 
 - Objective 1 — Landscape Review (complete): Combined a recent systematic literature
-  review (538 papers screened from 1,509 candidates, 209 analysed in full) with a
-  structured review of 8 commercial AI-powered LCA platforms, mapped against the four
+  review by Mensikova et al. (2026), not by Raj (538 papers screened from 1,509
+  candidates, 209 analysed in full), with Raj's own structured review of 8 commercial AI-powered LCA platforms, mapped against the four
   ISO 14040/14044 workflow stages. Key result: both research attention and commercial
   tooling concentrate almost exclusively on the Life Cycle Inventory stage — none of the
   8 platforms reviewed target AI-assisted goal-and-scope drafting or interpretation, the

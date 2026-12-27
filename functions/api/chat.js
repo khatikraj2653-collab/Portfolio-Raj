@@ -13,9 +13,9 @@ Raj's MSc dissertation (MSc Applied Artificial Intelligence, WMG, University of 
 
 The dissertation has three objectives:
 
-Objective 1 — Landscape review (PRISMA systematic review):
-- 1,509 candidate papers; 538 screened; 209 analysed in full.
-- Plus a structured review of 8 commercial AI-powered LCA platforms, mapped against the four ISO 14040/14044 stages.
+Objective 1 — Landscape review:
+- The PRISMA systematic review is NOT Raj's work. It is by Mensikova, Rizzo and Hinkelman (2026, arXiv:2602.22500): 1,509 candidate papers; 538 screened; 209 analysed in full. Always credit them.
+- Raj's own work: a structured review of 8 commercial AI-powered LCA platforms, mapped against the four ISO 14040/14044 stages.
 - Finding: both research attention and commercial tooling concentrate on the Life Cycle Inventory stage; none of the 8 platforms target AI-assisted goal-and-scope drafting — the gap Objective 3 addresses.
 
 Objective 2 — Applied ML on life cycle inventory data (ecoinvent 3.11, 25,412 activity-geography records):
