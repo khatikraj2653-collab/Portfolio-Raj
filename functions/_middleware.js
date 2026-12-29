@@ -1,12 +1,11 @@
 import { hashIp, putLog } from "./_lib/log.js";
 
-// Only log real page navigations — skip static assets and API routes so
-// one visitor loading the site doesn't create a dozen noisy log entries.
-function isPageRequest(pathname) {
-  if (pathname.startsWith("/api/")) return false;
-  if (pathname.startsWith("/admin")) return false;
-  if (/\.[a-z0-9]+$/i.test(pathname)) return false; // has a file extension
-  return true;
+// Only the home page counts as a visit: it is the one public page. /studio is
+// the owner's dashboard, and other addresses are mostly scanners asking for
+// pages this site doesn't have. Those are answered with the home page, so they
+// would otherwise look like real visits.
+function isHomePage(pathname) {
+  return pathname === "/";
 }
 
 // Match known bots, crawlers, monitors, and previewers so their traffic
@@ -43,7 +42,7 @@ export async function onRequest(context) {
     const ua = request.headers.get("User-Agent") || "";
     if (
       request.method === "GET" &&
-      isPageRequest(url.pathname) &&
+      isHomePage(url.pathname) &&
       !isBot(ua) &&
       env.ANALYTICS
     ) {

@@ -14,7 +14,7 @@ Personal portfolio site for Raj Khatik — MSc Applied AI candidate, University 
 ## Architecture
 
 - `index.html` / `admin.html` — the public single-page site and a private, password-gated analytics dashboard (not linked publicly)
-- `functions/_middleware.js` — logs every real page view (GET requests, skipping `/api/*`, `/admin`, and static assets) to KV as a `visit` record
+- `functions/_middleware.js` — logs home page views (`GET /`, skipping known bots) to KV as a `visit` record
 - `functions/api/chat.js` — the "Ask AI" endpoint: builds a system prompt from `functions/_lib/knowledge.js` (a curated knowledge doc) plus `functions/_lib/livePage.js` (a live scrape of `index.html` as a fallback source of truth), calls OpenAI, and logs the exchange to KV
 - `functions/api/contact.js` — logs contact form submissions to KV; actual email delivery happens client-side to Web3Forms
 - `functions/api/log.js` — a public logging endpoint, authenticated with a shared `X-Log-Secret` header, that the five external Streamlit apps (SemiBot, GoldBot, SilverBot, Hallucination Detector, Retail Research Assistant) POST visit/search/chat events to server-to-server, so everything lands in one shared analytics store
